@@ -36,19 +36,31 @@ make sure that all the Ip's make sense to you and anyone else, try and use 1 for
 
 **to set up a router on a stick**
 * config terminal
-* interface (port connectiong to router)
+* interface (port connecting to router)
 *switchport trunk native vlan 10
 *switchport nonegotiate
 *exit
 
-Vlans only need a vlan name and nuber
+make sure that all the pc's are on the right subnet and that they are connected the right port
 
-to change to trunk or access just go to the config tab of the router and select the port you want and it is one of the dropdown menues
+Vlan's only need a vlan name and number
 
-**show ip routes** shows all the routes on a router, used through router CLI
+to change to trunk or access just go to the config tab of the router and select the port you want and it is one of the drop down menus
+
+**show ip route** shows all the routes on a router, used through router CLI
 
 **to setup a rip router**
 *config terminal
 *router rip
+***
+
 *version 2
 *network (the network ip for at least 2 networks)
+
+**static routing**
+**to add a static route**
+*config
+*config terminal
+*ip route network address, subnet mask, next hop(the port)
+
+make sure that the network address is not the on that the port is on, and then next hop will not be either
