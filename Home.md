@@ -34,6 +34,8 @@ to let pc's ping routers on another lan that are connected get rid of another la
 
 make sure that all the Ip's make sense to you and anyone else, try and use 1 for the router ending
 
+***
+
 **to set up a router on a stick**
 * config terminal
 * interface (port connecting to router)
@@ -49,13 +51,16 @@ to change to trunk or access just go to the config tab of the router and select 
 
 **show ip route** shows all the routes on a router, used through router CLI
 
+***
+
 **to setup a rip router**
 *config terminal
 *router rip
-***
-
 *version 2
 *network (the network ip for at least 2 networks)
+
+***
+
 
 **static routing**
 **to add a static route**
